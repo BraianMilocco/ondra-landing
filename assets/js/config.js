@@ -19,8 +19,8 @@
  * ni comas finales), porque tools/landing.py lo lee para generar las páginas estáticas.
  */
 window.SITE_CONFIG = {
-  "brand": "Ondra Software",
-  "email": "contacto@ondrasoftware.com",
+  "brand": "OndraSoft",
+  "email": "contacto@ondrasoft.com",
   "whatsapp": "5490000000000",
   "whatsappMessage": {
     "es": "Hola! Vengo de la web y quiero consultar por un proyecto.",

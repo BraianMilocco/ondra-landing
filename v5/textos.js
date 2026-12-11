@@ -1,8 +1,8 @@
-/* Ondra Software  — textos por idioma. JSON válido entre llaves (lo lee tools/landing.py).
+/* OndraSoft  — textos por idioma. JSON válido entre llaves (lo lee tools/landing.py).
    Escribir cada idioma para su mercado: no traducir literal. */
 window.I18N_TEXTS = {
   "es": {
-    "meta.title": "Ondra",
+    "meta.title": "OndraSoft",
     "nav.projects": "Proyectos",
     "nav.team": "Equipo",
     "nav.cta": "Hablemos",
@@ -10,8 +10,8 @@ window.I18N_TEXTS = {
     "hero.title": "Del caos al código.",
     "hero.lead": "Convertimos complejidad en claridad: tomamos procesos desordenados y los volvemos software que anda.",
     "hero.cta2": "Ver proyectos",
-    "about.eyebrow": "Por qué Ondra",
-    "about.manifesto": "Ondra viene de onda: tomamos lo complejo y desordenado y lo convertimos en software claro, estable y fácil de mantener. Y lo hacemos con buena onda.",
+    "about.eyebrow": "Por qué OndraSoft",
+    "about.manifesto": "OndraSoft viene de onda: tomamos lo complejo y desordenado y lo convertimos en software claro, estable y fácil de mantener. Y lo hacemos con buena onda.",
     "what.eyebrow": "Qué hacemos",
     "what.title": "Tres cosas, bien hechas",
     "what.1.title": "Bots que atienden de verdad",
@@ -80,7 +80,7 @@ window.I18N_TEXTS = {
     "need.4": "Datos y reportes",
     "need.5": "Otra cosa",
     "footer.place": "Software desde Argentina",
-    "meta.description": "Ondra Software: consultora de software en Argentina. Convertimos complejidad en claridad: sistemas claros, estables y fáciles de mantener.",
+    "meta.description": "OndraSoft: consultora de software en Argentina. Convertimos complejidad en claridad: sistemas claros, estables y fáciles de mantener.",
     "hero.scroll": "Bajar",
     "team.prev": "Anterior",
     "team.next": "Siguiente",
@@ -93,7 +93,7 @@ window.I18N_TEXTS = {
     "nav.services": "Servicios"
   },
   "en": {
-    "meta.title": "Ondra",
+    "meta.title": "OndraSoft",
     "nav.projects": "Projects",
     "nav.team": "Team",
     "nav.cta": "Let's talk",
@@ -101,8 +101,8 @@ window.I18N_TEXTS = {
     "hero.title": "From noise to signal.",
     "hero.lead": "We turn complexity into clarity: messy processes in, software that simply works out.",
     "hero.cta2": "See projects",
-    "about.eyebrow": "Why Ondra",
-    "about.manifesto": "Ondra comes from onda, Spanish for wave: we take what's complex and messy and turn it into software that's clear, stable and easy to maintain.",
+    "about.eyebrow": "Why OndraSoft",
+    "about.manifesto": "OndraSoft comes from onda, Spanish for wave: we take what's complex and messy and turn it into software that's clear, stable and easy to maintain.",
     "what.eyebrow": "What we do",
     "what.title": "Three things, done well",
     "what.1.title": "Bots that actually help",
@@ -171,7 +171,7 @@ window.I18N_TEXTS = {
     "need.4": "Data & reporting",
     "need.5": "Something else",
     "footer.place": "Software from Argentina",
-    "meta.description": "Ondra Software is a software consultancy in Argentina. We turn complexity into clarity: software that's clear, stable and easy to maintain.",
+    "meta.description": "OndraSoft is a software consultancy in Argentina. We turn complexity into clarity: software that's clear, stable and easy to maintain.",
     "hero.scroll": "Scroll down",
     "team.prev": "Previous",
     "team.next": "Next",

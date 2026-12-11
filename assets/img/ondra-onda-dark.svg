@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 30 490 260" role="img" aria-label="Ondra">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 30 490 260" role="img" aria-label="OndraSoft">
   <style>
     /* La onda se dibuja de izquierda a derecha al cargar: del caos a la línea recta. */
     path { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 2.4s cubic-bezier(.6,0,.2,1) forwards; }

@@ -236,7 +236,7 @@ REDIRECT = """<!doctype html>
   <meta name="robots" content="noindex">
   <meta http-equiv="refresh" content="0; url={default}/">
   <link rel="canonical" href="{pre}/{default}/">
-  <title>Ondra</title>
+  <title>OndraSoft</title>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <script>
     var l = "{default}";

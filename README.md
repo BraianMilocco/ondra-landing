@@ -1,4 +1,4 @@
-# Ondra Software — landing
+# OndraSoft — landing
 
 Sitio en HTML, CSS y JS, sin frameworks ni dependencias. Una sola landing (la ex v5), en español e inglés, con los colores del logo.
 
@@ -21,7 +21,7 @@ llms.txt                   resumen para buscadores con IA
 | Uso | Color |
 |---|---|
 | Degradé de la onda | `#22D3EE` → `#0EA5E9` → `#1E4E7A` → `#0F172A` |
-| Texto "Ondra" | `#111827` |
+| Texto del nombre | `#111827` |
 | Texto "SOFTWARE" / secundario | `#4B5563` |
 
 ## Cómo verlo
@@ -32,14 +32,14 @@ llms.txt                   resumen para buscadores con IA
 ## Editar
 
 - Textos: `v5/textos.js` (claves `es` y `en`). El texto dentro del HTML es solo referencia.
-- Contacto: `assets/js/config.js`. El email (`contacto@ondrasoftware.com`) también está escrito en el HTML como respaldo sin JS.
+- Contacto: `assets/js/config.js`. El email (`contacto@ondrasoft.com`) también está escrito en el HTML como respaldo sin JS.
 - Formulario: sin `formEndpoint` funciona en modo prueba (no envía). Completar con Formspree, Web3Forms o un endpoint propio.
 
 ## Validar y publicar
 
 ```bash
 python3 tools/landing.py check
-python3 tools/landing.py build --base-url https://ondrasoftware.com --variantes v5 --raiz
+python3 tools/landing.py build --base-url https://ondrasoft.com --variantes v5 --raiz
 #   → dist/es/, dist/en/, dist/index.html (redirige según idioma)
 ```
 
@@ -49,7 +49,7 @@ Ya está configurado en `vercel.json`: Vercel corre `tools/landing.py build` (Py
 
 - **Con GitHub:** subir la carpeta a un repo → en Vercel "Add New → Project" → importar el repo → Deploy. No hay que tocar ninguna opción.
 - **Desde la terminal:** `npx vercel` (preview) y `npx vercel --prod` (producción).
-- **Dominio:** en el proyecto de Vercel, Settings → Domains → `ondrasoftware.com`. Si usan otro dominio, cambiar `--base-url` en `vercel.json` (se usa para canonical, hreflang y sitemap).
+- **Dominio:** en el proyecto de Vercel, Settings → Domains → `ondrasoft.com`. Si usan otro dominio, cambiar `--base-url` en `vercel.json` (se usa para canonical, hreflang y sitemap).
 
 Resultado: `/` redirige a `/es/` o `/en/` según el idioma del navegador; cada idioma es HTML estático con el texto ya escrito (bueno para SEO).
 
@@ -58,6 +58,6 @@ Resultado: `/` redirige a `/es/` o `/en/` según el idioma del navegador; cada i
 - LinkedIn de Nahuel Morena, fotos del equipo.
 - WhatsApp, agenda, GitHub y LinkedIn de la empresa en `config.js`.
 - `og:image`, JSON-LD de `Organization`.
-- SEO: posicionar como "Ondra Software" (Ondra solo compite con el escalador Adam Ondra).
+- Nombre: se usa "OndraSoft" para no confundirse con otra empresa llamada OndraSoft. El logo todavía dice "OndraSoft SOFTWARE": actualizarlo cuando esté el nuevo.
 
 Backup de las versiones anteriores (v1–v6 y la home de prototipos): `~/Escritorio/web-consultora-prototipos-backup-2026-12-11.tar.gz`.

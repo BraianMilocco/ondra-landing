@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Ondra</title>
+  <meta name="description" content="Ondra Software: consultora de software en Argentina. Convertimos complejidad en claridad: sistemas claros, estables y fáciles de mantener." data-i18n-attr="content:meta.description">
+  <meta property="og:title" content="Ondra Software — Del caos al código" data-i18n-attr="content:meta.title">
+  <meta property="og:description" content="Ondra Software: consultora de software en Argentina. Convertimos complejidad en claridad: sistemas claros, estables y fáciles de mantener." data-i18n-attr="content:meta.description">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b1220">
+  <script>
+    /* Tema antes de pintar: elección guardada > modo del sistema > oscuro. */
+    (function () {
+      var t; try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      if (t === "light") document.documentElement.setAttribute("data-theme", "light");
+    })();
+  </script>
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <!-- hreflang -->
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/tema-ondra.css">
+</head>
+<body>
+  <!--
+    Ondra Software — landing (ex v5 Aurora) con los colores del logo.
+    Proyectos reales: solo nombre y descripción, sin cifras.
+  -->
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" data-home title="Ir al inicio" data-i18n-attr="title:nav.home"><img class="only-dark" src="../assets/img/ondra-mark-dark.svg" alt="" width="44" height="23"><img class="only-light" src="../assets/img/ondra-mark.svg" alt="" width="44" height="23"><span>Ondra</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principal" data-i18n="nav.toggle">Menú</button>
+      <nav id="nav-principal" class="site-nav" aria-label="Principal" data-i18n-attr="aria-label:nav.label">
+        <ul>
+          <li><a href="#servicios" data-i18n="nav.services">Servicios</a></li>
+          <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+          <li><a href="#equipo" data-i18n="nav.team">Equipo</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar entre modo claro y oscuro" data-i18n-attr="aria-label:theme.toggle"></button>
+          <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.label">
+            <a href="?lang=es" data-set-lang="es" hreflang="es" lang="es">ES</a>
+            <a href="?lang=en" data-set-lang="en" hreflang="en" lang="en">EN</a>
+          </div>
+          <a class="btn btn--primary btn--sm" href="#contacto" data-i18n="nav.cta">Hablemos</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container">
+        <img class="hero-wave only-dark" src="../assets/img/ondra-onda-dark.svg" alt="" width="520" height="276">
+        <img class="hero-wave only-light" src="../assets/img/ondra-onda.svg" alt="" width="520" height="276">
+        <p class="pill" data-reveal><span class="status" data-i18n="hero.status">Disponibles para nuevos proyectos</span></p>
+        <h1 data-words data-i18n="hero.title">Del caos al código.</h1>
+        <p class="lead" data-reveal style="--i:3" data-i18n="hero.lead">Convertimos complejidad en claridad: tomamos procesos desordenados y los volvemos software que anda.</p>
+        <div class="btn-row" data-reveal style="--i:4">
+          <a class="btn btn--primary" href="#contacto" data-config-href="whatsapp" data-lang-only="es" data-i18n="cta.whatsapp">Escribinos por WhatsApp</a>
+          <a class="btn btn--primary" href="#contacto" data-config-href="calendar" data-lang-only="en" data-i18n="cta.book" hidden>Book a 30-min call</a>
+          <a class="btn btn--glass" href="#proyectos" data-i18n="hero.cta2">Ver proyectos</a>
+        </div>
+        <a class="scroll-hint" href="#servicios" aria-label="Bajar" data-i18n-attr="aria-label:hero.scroll"></a>
+      </div>
+    </section>
+
+    <!-- QUÉ HACEMOS -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal data-i18n="what.eyebrow">Qué hacemos</p>
+          <h2 data-words data-i18n="what.title">Tres cosas, bien hechas</h2>
+        </div>
+        <div class="grid">
+          <article class="card" data-spotlight data-reveal style="--i:0"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg></div><h3 data-i18n="what.1.title">Bots que atienden de verdad</h3><p data-i18n="what.1.text">En WhatsApp o en tu web, conectados a tus datos y con derivación a una persona.</p></article>
+          <article class="card" data-spotlight data-reveal style="--i:1"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></div><h3 data-i18n="what.2.title">Buscadores con IA</h3><p data-i18n="what.2.text">Sobre tus contratos, manuales o normativas, citando siempre la fuente.</p></article>
+          <article class="card" data-spotlight data-reveal style="--i:2"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/></svg></div><h3 data-i18n="what.3.title">Backends y automatización</h3><p data-i18n="what.3.text">APIs, integraciones, scraping y reportes que reemplazan planillas.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal data-i18n="proj.eyebrow">Proyectos</p>
+          <h2 data-words data-i18n="proj.title">En qué estuvimos trabajando</h2>
+          <p class="lead" data-reveal data-i18n="proj.lead">Algunas de las empresas y proyectos en los que trabajamos.</p>
+        </div>
+        <div class="grid projects">
+          <article class="card" data-spotlight data-reveal style="--i:0"><p class="meta" data-i18n="p1.meta">Agro</p><h3>GeoAgro</h3><p data-i18n="p1.text">Soluciones web para el agro.</p></article>
+          <article class="card" data-spotlight data-reveal style="--i:1"><p class="meta" data-i18n="p2.meta">Romasanta y Asociados · IA</p><h3>Romy</h3><p data-i18n="p2.text">Agentes de IA, en desarrollo.</p></article>
+          <article class="card" data-spotlight data-reveal style="--i:2"><p class="meta" data-i18n="p3.meta">Producto · Web-app</p><h3>Scrapy</h3><p data-i18n="p3.text">Web-app y desarrollo de producto de punta a punta.</p></article>
+          <article class="card" data-spotlight data-reveal style="--i:3"><p class="meta" data-i18n="p4.meta">Backend</p><h3>Amalgam</h3><p data-i18n="p4.text">Backend e integraciones.</p></article>
+          <article class="card" data-spotlight data-reveal style="--i:4"><p class="meta" data-i18n="p5.meta">Sustentabilidad · IA</p><h3>EcoSnapshot</h3><p data-i18n="p5.text">Plataforma con IA para generar reportes de sustentabilidad.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LLAMADO A LA ACCIÓN (mitad de página) -->
+    <section class="section section--tight" id="cta">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2 data-i18n="ctamid.title">¿Tenés un proceso que es un caos?</h2>
+            <p data-i18n="ctamid.text">Contanos qué necesitás. Te responde alguien del equipo en el día hábil.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#contacto" data-config-href="whatsapp" data-lang-only="es" data-i18n="cta.whatsapp">Escribinos por WhatsApp</a>
+            <a class="btn btn--primary" href="#contacto" data-config-href="calendar" data-lang-only="en" data-i18n="cta.book" hidden>Book a 30-min call</a>
+            <a class="btn btn--glass" href="#contacto" data-i18n="ctamid.form">Dejanos un mensaje</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUÉ ONDRA (corto) -->
+    <section class="section section--tight" id="nosotros">
+      <div class="container about-short" data-reveal>
+        <p class="eyebrow" data-i18n="about.eyebrow">Por qué Ondra</p>
+        <p class="manifesto" data-i18n="about.manifesto">Ondra viene de onda: tomamos lo complejo y desordenado y lo convertimos en software claro, estable y fácil de mantener. Y lo hacemos con buena onda.</p>
+      </div>
+    </section>
+
+    <!-- EQUIPO EN CARRUSEL -->
+    <section class="section" id="equipo">
+      <div class="container" data-scroller>
+        <div class="scroller-head">
+          <div>
+            <p class="eyebrow" data-reveal data-i18n="team.eyebrow">Equipo</p>
+            <h2 data-words data-i18n="team.title">Hablás con quien construye</h2>
+          </div>
+          <div class="scroller-nav">
+            <button type="button" data-scroll="prev" aria-label="Anterior" data-i18n-attr="aria-label:team.prev">←</button>
+            <button type="button" data-scroll="next" aria-label="Siguiente" data-i18n-attr="aria-label:team.next">→</button>
+          </div>
+        </div>
+        <div class="scroller-track">
+          <article class="card person" data-spotlight><div class="avatar avatar--1" aria-hidden="true">JM</div><h3>Julián Marsal</h3><p class="role" data-i18n="team.1.role">Cofundador · Python y AWS</p><p class="small" data-i18n="team.1.bio">Muchos años construyendo y manteniendo sistemas en producción con Python y AWS. Sabe lo que es sostener un sistema en el tiempo.</p><p class="links"><a href="https://www.linkedin.com/in/juli%C3%A1n-marsal-84b615190/" target="_blank" rel="noopener">LinkedIn</a></p></article>
+          <article class="card person" data-spotlight><div class="avatar avatar--2" aria-hidden="true">BM</div><h3>Braian Milocco</h3><p class="role" data-i18n="team.2.role">Cofundador · Backend e IA</p><p class="small" data-i18n="team.2.bio">Más de 5 años en backend con Python. Lideró tecnología en una plataforma de sustentabilidad, armó un asistente de WhatsApp conectado a un CRM para aseguradoras y hoy construye agentes de IA sobre Azure.</p><p class="links"><a href="https://www.linkedin.com/in/braian-milocco-9a627a163/" target="_blank" rel="noopener">LinkedIn</a></p></article>
+          <article class="card person" data-spotlight><div class="avatar avatar--3" aria-hidden="true">MT</div><h3>Martín Tau</h3><p class="role" data-i18n="team.3.role">Full stack · Tech lead</p><p class="small" data-i18n="team.3.bio">Más de 15 años en desarrollo: full stack, tech lead y líder de proyectos. Investigador en LIFIA y ayudante en la Facultad de Informática de la UNLP.</p><p class="links"><a href="https://www.linkedin.com/in/taumartin/" target="_blank" rel="noopener">LinkedIn</a></p></article>
+          <article class="card person" data-spotlight><div class="avatar avatar--4" aria-hidden="true">NM</div><h3>Nahuel Morena</h3><p class="role" data-i18n="team.4.role">Apps móviles · Backend y frontend</p><p class="small" data-i18n="team.4.bio">Desarrolla apps móviles de punta a punta, del backend al frontend.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO TRABAJAMOS -->
+    <section class="section" id="proceso">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal data-i18n="process.eyebrow">Cómo trabajamos</p>
+          <h2 data-words data-i18n="process.title">De la primera charla al sistema andando</h2>
+        </div>
+        <ol class="glow-steps">
+          <li data-reveal style="--i:0"><h3 data-i18n="process.1.title">Charla de 30 minutos</h3><p data-i18n="process.1.text">Nos contás el problema. Si no somos los indicados, te lo decimos.</p></li>
+          <li data-reveal style="--i:1"><h3 data-i18n="process.2.title">Propuesta clara</h3><p data-i18n="process.2.text">Alcance, plazos y qué necesitamos de tu equipo, en un documento corto.</p></li>
+          <li data-reveal style="--i:2"><h3 data-i18n="process.3.title">Entregas semanales</h3><p data-i18n="process.3.text">Cada semana ves algo funcionando, no un informe de avance.</p></li>
+          <li data-reveal style="--i:3"><h3 data-i18n="process.4.title">Traspaso y soporte</h3><p data-i18n="process.4.text">Documentación, capacitación y soporte después del lanzamiento.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- STACK (desplegable) -->
+    <section class="section section--tight" id="stack">
+      <div class="container">
+        <details class="stack-details">
+          <summary><span class="eyebrow" data-i18n="stack.eyebrow">Stack</span><span class="stack-sum" data-i18n="stack.title">Con qué trabajamos y para qué</span></summary>
+          <p class="lead" data-i18n="stack.lead">Herramientas probadas antes que la novedad de la semana. Si tu empresa ya usa otra cosa, nos adaptamos.</p>
+        <div class="cloud">
+          <div class="card"><h3 data-i18n="stack.c1">Backend</h3><ul><li>Python</li><li>Django</li><li>DRF</li><li>FastAPI</li><li>Celery</li><li>Redis</li></ul><p data-i18n="stack.c1.note">Sistemas con muchas reglas de negocio, APIs y tareas en segundo plano.</p></div>
+          <div class="card"><h3 data-i18n="stack.c2">IA aplicada</h3><ul><li>LangGraph</li><li>RAG</li><li>pgvector</li><li>OpenAI</li><li>Claude</li><li>Gemini</li></ul><p data-i18n="stack.c2.note">Agentes que usan herramientas, buscadores que citan la fuente y evaluación de calidad.</p></div>
+          <div class="card"><h3 data-i18n="stack.c3">Datos</h3><ul><li>PostgreSQL</li><li>PostGIS</li><li>Playwright</li><li>Odoo</li><li>Pandas</li></ul><p data-i18n="stack.c3.note">Datos transaccionales y geográficos, scraping de portales y reportes en el ERP.</p></div>
+          <div class="card"><h3 data-i18n="stack.c4">Infraestructura</h3><ul><li>Docker</li><li>GCP</li><li>AWS</li><li>Oracle Cloud</li><li>CI/CD</li></ul><p data-i18n="stack.c4.note">Desplegamos en tu cuenta, con tests y deploy automáticos.</p></div>
+        </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section contact-big" id="contacto">
+      <div class="container">
+        <p class="eyebrow" data-reveal data-i18n="contact.eyebrow">Contacto</p>
+        <h2 class="grad-text" data-reveal data-i18n="contact.big">Hablemos.</h2>
+        <p class="lead" data-reveal data-i18n="contact.lead">Contanos qué tenés en mente. Te responde una de las personas del equipo, en el día hábil.</p>
+        <div class="btn-row" data-reveal>
+          <a class="btn btn--primary" href="#" data-config-href="whatsapp" data-lang-only="es" data-i18n="cta.whatsapp">Escribinos por WhatsApp</a>
+          <a class="btn btn--primary" href="#" data-config-href="calendar" data-lang-only="en" data-i18n="cta.book" hidden>Book a 30-min call</a>
+          <a class="btn btn--glass" href="#" data-config-href="email">contacto@ondrasoftware.com</a>
+        </div>
+        <div class="split split--top contact-grid">
+          <div class="faq" data-reveal>
+            <details><summary data-i18n="faq.1.q">¿Cómo cotizan?</summary><p data-i18n="faq.1.a">Después de la primera charla te mandamos una propuesta con alcance, plazos y valor. Sin letra chica.</p></details>
+            <details><summary data-i18n="faq.2.q">¿Trabajan con empresas chicas?</summary><p data-i18n="faq.2.a">Sí. Muchos de nuestros proyectos son para pymes que quieren automatizar algo puntual.</p></details>
+            <details><summary data-i18n="faq.3.q">¿De quién es el código?</summary><p data-i18n="faq.3.a">Tuyo, desde el primer día, en tus repositorios y tu nube.</p></details>
+            <details><summary data-i18n="faq.4.q">¿Pueden sumarse a un proyecto que ya existe?</summary><p data-i18n="faq.4.a">Sí, siempre que podamos ver el código y hablar con quien lo mantiene.</p></details>
+          </div>
+          <form class="form" data-form novalidate data-reveal style="--i:1">
+            <fieldset class="chips">
+              <legend data-i18n="form.need">¿Qué necesitás?</legend>
+              <label class="chip"><input type="checkbox" name="necesidad" value="bot"><span data-i18n="need.1">Bot de WhatsApp</span></label>
+              <label class="chip"><input type="checkbox" name="necesidad" value="rag"><span data-i18n="need.2">Buscador con IA</span></label>
+              <label class="chip"><input type="checkbox" name="necesidad" value="backend"><span data-i18n="need.3">Backend o API</span></label>
+              <label class="chip"><input type="checkbox" name="necesidad" value="datos"><span data-i18n="need.4">Datos y reportes</span></label>
+              <label class="chip"><input type="checkbox" name="necesidad" value="otro"><span data-i18n="need.5">Otra cosa</span></label>
+            </fieldset>
+            <div class="form-row">
+              <div class="field"><label for="v5-name" data-i18n="form.name">Nombre</label><input id="v5-name" name="nombre" autocomplete="name" required></div>
+              <div class="field"><label for="v5-email" data-i18n="form.email">Email laboral</label><input id="v5-email" name="email" type="email" autocomplete="email" required></div>
+            </div>
+            <div class="field"><label for="v5-msg" data-i18n="form.message">¿Qué quieren construir?</label><textarea id="v5-msg" name="mensaje" required placeholder="Contanos el problema, no hace falta tener todo definido." data-i18n-attr="placeholder:form.message.ph"></textarea></div>
+            <div class="hp" aria-hidden="true"><input name="_gotcha" tabindex="-1" autocomplete="off"></div>
+            <button class="btn btn--primary" type="submit" data-i18n="form.submit">Enviar</button>
+            <p class="small" data-i18n="form.privacy">Usamos tus datos solo para responderte.</p>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Ondra Software</strong> · <span data-i18n="footer.place">Software e IA desde Argentina</span></p>
+      <ul class="footer-links">
+        <li><a href="#" data-config-href="email">contacto@ondrasoftware.com</a></li>
+        <li><a href="#" data-config-href="github">GitHub</a></li>
+        <li><a href="#" data-config-href="linkedin">LinkedIn</a></li>
+        <li><a href="/llms.txt" data-i18n="footer.llms">llms.txt</a></li>
+      </ul>
+      <p>© <span data-year>2026</span> Ondra Software. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/textos-comunes.js"></script>
+  <script src="textos.js"></script>
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/fx.js"></script>
+</body>
+</html>

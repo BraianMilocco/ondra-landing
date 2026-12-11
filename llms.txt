@@ -1,0 +1,11 @@
+# Ondra Software
+
+> Consultora de software de Argentina. Convertimos complejidad en claridad: tomamos procesos desordenados y los volvemos software claro, estable y fácil de mantener.
+
+Ondra viene de "onda": transformar algo caótico (una onda irregular) en algo que funciona (una línea recta). Trabajamos con Python, Django, FastAPI, IA aplicada, PostgreSQL, web y apps móviles.
+
+## Contacto
+- Email: contacto@ondrasoftware.com
+
+## English
+- Ondra Software — From noise to signal. We turn complexity into clarity.

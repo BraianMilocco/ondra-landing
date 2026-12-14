@@ -45,6 +45,8 @@ python3 tools/landing.py build --base-url https://ondrasoft.com --variantes v5 -
 
 ## Subir a Vercel
 
+Publicado en: https://ondra-landing-opal.vercel.app/es/
+
 Ya está configurado en `vercel.json`: Vercel corre `tools/landing.py build` (Python, sin dependencias) y publica `dist/`.
 
 - **Con GitHub:** subir la carpeta a un repo → en Vercel "Add New → Project" → importar el repo → Deploy. No hay que tocar ninguna opción.

@@ -342,7 +342,8 @@ a { color: var(--accent); text-underline-offset: 3px; }
 /* --- Efectos compartidos v4–v6 --- */
 .hover-preview { position: fixed; left: 0; top: 0; width: 320px; height: auto; border-radius: 12px; pointer-events: none; z-index: 70; opacity: 0; transition: opacity .2s ease; box-shadow: 0 30px 60px -20px rgba(0,0,0,.45); }
 .hover-preview.is-on { opacity: 1; }
-.scroller-track { display: grid; grid-auto-flow: column; grid-auto-columns: min(82%, 340px); gap: var(--s3); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--s2); scrollbar-width: thin; }
+.scroller-track { display: grid; grid-auto-flow: column; grid-auto-columns: min(82%, 340px); gap: var(--s3); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--s2); scrollbar-width: none; }
+.scroller-track::-webkit-scrollbar { display: none; } /* sin barra: se desliza con el dedo o con las flechas */
 .scroller-track > * { scroll-snap-align: start; }
 .scroller-nav { display: flex; gap: var(--s1); }
 .scroller-nav button { min-width: 44px; min-height: 44px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--bg); color: var(--fg); font: inherit; font-size: 1.1rem; cursor: pointer; }

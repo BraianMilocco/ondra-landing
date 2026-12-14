@@ -245,5 +245,19 @@
         track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: reduce ? "auto" : "smooth" });
       });
     });
+
+    // amague: la primera vez que el carrusel entra en pantalla, las tarjetas se corren un poco
+    // y vuelven, para mostrar que se puede deslizar. Una sola vez, sin rotación automática,
+    // y solo si hay algo para deslizar (en escritorio el equipo entra en una fila y no pasa nada).
+    if (reduce || !("IntersectionObserver" in window)) return;
+    var stopNudge = function () { track.classList.remove("is-nudging"); };
+    onView([track], function () {
+      if (track.scrollWidth - track.clientWidth < 8 || track.scrollLeft > 0) return;
+      track.classList.add("is-nudging");
+      track.addEventListener("animationend", stopNudge, { once: true });
+      ["pointerdown", "touchstart", "wheel"].forEach(function (ev) {
+        track.addEventListener(ev, stopNudge, { once: true, passive: true });
+      });
+    }, { threshold: 0.6 });
   });
 })();

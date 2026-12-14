@@ -112,9 +112,6 @@ a { color: var(--link); }
 .hero h1 { max-width: 15ch; }
 .hero .btn-row { justify-content: center; }
 .hero-wave { display: block; width: min(100%, 400px); height: auto; margin: 0 auto var(--s2); }
-.scroll-hint { display: block; width: 26px; height: 42px; margin: var(--s5) auto 0; border: 2px solid var(--line); border-radius: 14px; position: relative; }
-.scroll-hint::after { content: ""; position: absolute; left: 50%; top: 8px; width: 4px; height: 8px; margin-left: -2px; border-radius: 2px; background: var(--sky); animation: hint 1.8s ease-in-out infinite; }
-@keyframes hint { 60% { transform: translateY(12px); opacity: 0; } 100% { opacity: 0; } }
 
 /* --- tarjetas --- */
 .glass, .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); backdrop-filter: blur(12px); box-shadow: var(--shadow); }
@@ -143,6 +140,9 @@ a { color: var(--link); }
 /* --- equipo en carrusel --- */
 .scroller-head { display: flex; justify-content: space-between; align-items: end; gap: var(--s2); flex-wrap: wrap; margin-bottom: var(--s3); }
 .scroller-nav button { background: var(--card); border-color: var(--line); color: var(--fg); }
+/* amague del carrusel (fx.js): las tarjetas se corren un poco y vuelven, una sola vez */
+.scroller-track.is-nudging > * { animation: nudge 1.5s cubic-bezier(.3,.7,.3,1) .2s both; }
+@keyframes nudge { 0%, 100% { transform: none; } 45% { transform: translateX(-40%); } }
 .person { padding: var(--s3); }
 .avatar { display: grid; place-items: center; width: 88px; height: 88px; border-radius: 26px; font-weight: 800; font-size: 1.4rem; color: #fff; }
 .avatar--1 { background: linear-gradient(135deg, var(--cyan), var(--sky)); }

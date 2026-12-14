@@ -84,6 +84,12 @@
   if (fixed) {
     // páginas generadas: recordar el idioma elegido para la redirección de la raíz
     try { localStorage.setItem("lang", fixed); } catch (e) {}
+    // cambio de idioma a mano: el middleware de la raíz (middleware.js) lo respeta en la próxima visita
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest("[data-set-lang]");
+      var lang = a && a.getAttribute("data-set-lang");
+      if (SUPPORTED.indexOf(lang) !== -1) document.cookie = "lang=" + lang + "; path=/; max-age=31536000; SameSite=Lax";
+    });
   } else {
     document.addEventListener("click", function (e) {
       var a = e.target.closest("[data-set-lang]");

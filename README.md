@@ -51,7 +51,18 @@ Ya está configurado en `vercel.json`: Vercel corre `tools/landing.py build` (Py
 - **Desde la terminal:** `npx vercel` (preview) y `npx vercel --prod` (producción).
 - **Dominio:** en el proyecto de Vercel, Settings → Domains → `ondrasoft.com`. Si usan otro dominio, cambiar `--base-url` en `vercel.json` (se usa para canonical, hreflang y sitemap).
 
-Resultado: `/` redirige a `/es/` o `/en/` según el idioma del navegador; cada idioma es HTML estático con el texto ya escrito (bueno para SEO).
+Resultado: `/` redirige a `/es/` o `/en/`; cada idioma es HTML estático con el texto ya escrito (bueno para SEO).
+
+### Idioma según el país
+
+`middleware.js` (Vercel Routing Middleware, sin dependencias) decide a dónde va la raíz `/`:
+
+- IP de un país de habla hispana (España, Hispanoamérica sin Brasil, Puerto Rico, Guinea Ecuatorial) → `/es/`.
+- El resto del mundo → `/en/`.
+- Antes que el país: `?lang=es|en` en la URL y el idioma elegido a mano en el selector (cookie `lang`, 1 año).
+- Sin dato de país: idioma del navegador (español → `/es/`, otro → `/en/`).
+
+Las URLs `/es/` y `/en/` no se redirigen nunca. En local no hay middleware: la raíz la resuelve `dist/index.html` con el idioma del navegador.
 
 ## Pendiente
 

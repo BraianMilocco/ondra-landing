@@ -239,8 +239,9 @@ REDIRECT = """<!doctype html>
   <title>OndraSoft</title>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <script>
+    /* Respaldo si no corre middleware.js (que decide por país de la IP): idioma ya visto > navegador en español > inglés. */
     var l = "{default}";
-    try {{ l = localStorage.getItem("lang") || ((navigator.language || "").slice(0, 2) === "en" ? "en" : "{default}"); }} catch (e) {{}}
+    try {{ l = localStorage.getItem("lang") || ((navigator.language || "").slice(0, 2) === "es" ? "es" : "en"); }} catch (e) {{}}
     if (["es", "en"].indexOf(l) === -1) l = "{default}";
     location.replace(l + "/");
   </script>
